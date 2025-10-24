@@ -1,0 +1,6 @@
+*.vscode
+*.tmx
+*.tiled-project
+*.tiled-session
+*.tsx
+*.save
